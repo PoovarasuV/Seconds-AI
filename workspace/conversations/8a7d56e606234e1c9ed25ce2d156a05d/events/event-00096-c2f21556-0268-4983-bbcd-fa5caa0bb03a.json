@@ -1,0 +1,1 @@
+{"id":"c2f21556-0268-4983-bbcd-fa5caa0bb03a","timestamp":"2026-12-15T18:06:03.031767","source":"environment","parent_id":"0b6c9cc1-893d-44c5-b279-e686f784a0ef","code":"MaxIterationsReached","detail":"Agent reached maximum iterations limit (30).","classification":{"kind":"agent_action","retryable":false,"user_action":"none"},"kind":"ConversationErrorEvent"}

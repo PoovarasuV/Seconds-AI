@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1797337714865,
+    "title": "CRUD test",
+    "done": false,
+    "createdAt": "2026-12-15T12:28:34.865Z"
+  },
+  {
+    "id": 1,
+    "title": "Ship the notes API",
+    "done": true,
+    "createdAt": "2026-12-01T10:00:00Z"
+  },
+  {
+    "id": 2,
+    "title": "Write setup documentation",
+    "done": true,
+    "createdAt": "2026-12-02T10:00:00Z"
+  }
+]

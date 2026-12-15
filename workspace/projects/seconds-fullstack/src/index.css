@@ -1,0 +1,19 @@
+*{box-sizing:border-box;margin:0}body{font-family:Inter,system-ui,sans-serif;background:#f6f6f6;color:#111}
+.wrap{max-width:640px;margin:0 auto;padding:36px 20px}
+h1{font-size:24px;margin-bottom:4px}
+.sub{color:#666;font-size:13px;margin-bottom:22px}
+.api-status{font-size:11px;padding:4px 10px;border-radius:20px;border:1px solid #ccc;display:inline-block;margin-bottom:18px}
+.api-status.up{background:#111;color:#fff}
+.api-status.down{background:#fff;color:#b00;border-color:#f0c0c0}
+.card{background:#fff;border:1px solid #e2e2e2;border-radius:12px;padding:18px;margin-bottom:16px}
+.row{display:flex;gap:10px}
+.input{flex:1;padding:11px 13px;border:1px solid #ccc;border-radius:8px;font-size:14px}
+.btn{padding:11px 18px;border:0;border-radius:8px;background:#111;color:#fff;font-weight:600;cursor:pointer}
+.note{display:flex;align-items:center;gap:12px;padding:12px 2px;border-bottom:1px solid #eee}
+.note:last-child{border-bottom:0}
+.note.done .t{text-decoration:line-through;color:#999}
+.t{flex:1;font-size:14px}
+.icon-btn{border:0;background:none;color:#888;cursor:pointer;font-size:14px;padding:4px 8px}
+.icon-btn:hover{color:#111}
+.empty{color:#888;font-size:13px;text-align:center;padding:24px 0}
+.err{background:#fff;border:1px solid #f0c0c0;color:#b00;border-radius:8px;padding:10px 14px;font-size:12px;margin-bottom:14px}

@@ -1,0 +1,4 @@
+# OpenHands currently requires Python 3.12 or newer.
+openhands-agent-server>=1.0.0
+openhands-sdk>=1.0.0
+openhands-tools>=1.0.0

@@ -1,0 +1,37 @@
+[
+  {
+    "title": "Setup data structures and initial inventory data",
+    "notes": "Design state models, initial mock data, and navigation tabs",
+    "status": "done"
+  },
+  {
+    "title": "Build Dashboard view",
+    "notes": "Implement overview dashboard with KPIs, low stock alerts, and quick actions",
+    "status": "todo"
+  },
+  {
+    "title": "Build Inventory Products management view",
+    "notes": "Implement product table, filtering, sorting, add/edit product modals, and stock adjustment",
+    "status": "todo"
+  },
+  {
+    "title": "Build Stock Movements / Transactions view",
+    "notes": "Implement stock movement transaction history and logging",
+    "status": "todo"
+  },
+  {
+    "title": "Build Suppliers management view",
+    "notes": "Implement supplier management view",
+    "status": "todo"
+  },
+  {
+    "title": "Build Analytics & Reports view",
+    "notes": "Implement Analytics, category breakdown, and CSV export",
+    "status": "todo"
+  },
+  {
+    "title": "Test and verify production build",
+    "notes": "Verify build and functionality",
+    "status": "todo"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Setup project configuration and boilerplate files",
+    "notes": "Set up package.json, index.html, vite.config.js, main.jsx, index.css, and node_modules symlink",
+    "status": "todo"
+  },
+  {
+    "title": "Implement student portfolio in App.jsx",
+    "notes": "Create comprehensive student portfolio with hero, about, education, skills, filterable projects, and contact form",
+    "status": "todo"
+  },
+  {
+    "title": "Test and verify build",
+    "notes": "Verify build with npm run build",
+    "status": "todo"
+  }
+]

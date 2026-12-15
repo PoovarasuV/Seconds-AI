@@ -1,0 +1,26 @@
+*{box-sizing:border-box;margin:0}body{font-family:Inter,system-ui,sans-serif;background:#fff;color:#111}
+nav{position:sticky;top:0;background:#fff;border-bottom:1px solid #eee;padding:16px 24px;display:flex;justify-content:space-between;align-items:center;z-index:5}
+nav .logo{font-weight:800;letter-spacing:1px}
+nav a{color:#555;text-decoration:none;font-size:13px;margin-left:22px}
+nav a:hover{color:#000}
+@media(max-width:640px){nav a{display:none}}
+section{max-width:900px;margin:0 auto;padding:72px 24px}
+.hero{text-align:center;padding:110px 24px 80px}
+.hero h1{font-size:44px;letter-spacing:-1.5px;margin-bottom:14px}
+.hero p{color:#666;font-size:16px;max-width:520px;margin:0 auto 28px}
+.btn{display:inline-block;background:#111;color:#fff;text-decoration:none;padding:13px 26px;border-radius:8px;font-weight:600;font-size:14px;border:0;cursor:pointer;font-family:inherit}
+.btn.ghost{background:#fff;color:#111;border:1px solid #ddd;margin-left:10px}
+.label{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#999;margin-bottom:14px}
+h2{font-size:28px;letter-spacing:-.8px;margin-bottom:26px}
+.about p{color:#444;line-height:1.8;font-size:15px;max-width:640px}
+.skills{display:flex;flex-wrap:wrap;gap:10px}
+.skill{border:1px solid #ddd;border-radius:20px;padding:8px 18px;font-size:13px}
+.projects{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px}
+.project{border:1px solid #eee;border-radius:12px;padding:22px}
+.project h3{font-size:15px;margin-bottom:8px}
+.project p{font-size:13px;color:#666;line-height:1.6}
+.project .tag{font-size:10px;color:#999;text-transform:uppercase;letter-spacing:1px;margin-top:12px;display:block}
+footer{border-top:1px solid #eee;padding:40px 24px;text-align:center;color:#888;font-size:13px}
+.contact-form{display:flex;flex-direction:column;gap:12px;max-width:480px}
+.contact-form input,.contact-form textarea{padding:12px 14px;border:1px solid #ddd;border-radius:8px;font-size:14px;font-family:inherit}
+.contact-form button{align-self:flex-start}
