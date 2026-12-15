@@ -2,19 +2,31 @@
 
 **Ideas to applications. Faster.**
 
-SECONDS is an AI-assisted application development workspace. Coding tasks run through the OpenHands Software Agent SDK / Agent Server, with Google Gemini configured as the single model behind the agent. The customer UI displays only **SECONDS AI**.
+**SECONDS** is an AI-assisted application development workspace that transforms ideas into applications using autonomous AI coding agents. Users can describe development tasks, generate and modify source code, manage projects, generate documentation, inspect code quality, and export complete projects from a unified workspace.
 
 ## What is included
 
-- React + TypeScript + Vite workspace UI with black-and-white styling.
-- Express backend on `127.0.0.1:8788`.
-- OpenHands Agent Server on `127.0.0.1:8000`.
-- Python bridge using the OpenHands SDK to connect the SECONDS backend to the Agent Server.
-- Gemini configured server-side; no model selector or API key in the browser.
-- Browser-local project list and source editor.
-- Project ZIP export.
-- Gemini-assisted project documentation pack.
-- Lightweight heuristic quality inspection.
+- AI-Powered Application Development: Generate and modify applications using natural-language instructions.
+
+- OpenHands Agent Integration: Autonomous coding workflows powered by the OpenHands SDK and Agent Server.
+
+- Google Gemini Integration: Gemini provides the intelligence behind agent reasoning and AI-powered features.
+
+- React + TypeScript Workspace: Responsive development environment with minimal black-and-white styling.
+
+- Express Backend: Handles API requests, project synchronization, AI integrations, and agent execution.
+
+- Python Bridge: Connects the SECONDS backend with the OpenHands Agent Server.
+
+- Multi-File Code Editing: Create and modify multiple files within a project workspace.
+
+- Project Management: Browser-local project list and source code editor.
+
+- AI Documentation Generator: Generate structured project documentation using Gemini.
+
+- Quality Inspector: Lightweight heuristic-based source code inspection.
+
+- Project Export: Download complete project source code as a ZIP archive.
 
 ## Architecture
 
@@ -137,23 +149,6 @@ The Agent Server can execute terminal commands and access files available to its
 
 Before allowing external users, move each project into a dedicated disposable Docker/Kubernetes workspace with CPU, memory, disk, network and time limits; enforce ownership and authentication; use a private Agent Server network; add audit logs, rate limits, secret isolation and abuse controls. A prompt telling an agent to stay in a directory is not a security boundary.
 
-## Current implementation status
-
-| Feature | Status |
-|---|---|
-| SECONDS branding and responsive workspace | Included |
-| OpenHands SDK + Agent Server connection | Implemented; requires local setup and live verification |
-| Gemini as the single agent model | Configured server-side; requires valid key/model access |
-| Multi-file agent edits | Implemented through project workspace sync |
-| Agent terminal/tool operations | Performed by OpenHands; no interactive terminal panel yet |
-| Live progress streaming | Not implemented; task response is synchronous |
-| Executable browser preview | Not implemented; current preview is informational source preview |
-| Project documentation generation | Included via server-side Gemini call |
-| Quality Inspector | Basic static heuristics only; not a security certification |
-| Source ZIP export | Included |
-| Supabase auth and cloud persistence | Deferred; projects currently persist in browser localStorage |
-| Credits, subscriptions and Razorpay | Deferred; no payment or credit deduction is active |
-| Production multi-user sandbox | Not included |
 
 ## Useful commands
 
